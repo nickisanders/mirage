@@ -113,7 +113,13 @@ build out of the box.
 
 ## Screenshots
 
-(screenshots go here before submission)
+Live data from December 1, 2026:
+
+![Overview: class tiles and the attention-vs-flow quadrant scatter](docs/overview.jpg)
+
+![Sharpest divergences and the auto-written weekly note](docs/divergences-and-note.jpg)
+
+![Dark mode](docs/dark-mode.jpg)
 
 ## License
 
