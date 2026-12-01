@@ -33,6 +33,7 @@ jobs:
         env:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           LUNARCRUSH_API_KEY: ${{ secrets.LUNARCRUSH_API_KEY }}
+          MIRAGE_UNIVERSE_SIZE: "300"
         run: |
           if [ -n "$COINGECKO_API_KEY" ] && [ -n "$LUNARCRUSH_API_KEY" ]; then
             npm run refresh
