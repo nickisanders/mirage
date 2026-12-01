@@ -28,16 +28,19 @@ jobs:
       - run: npm ci
       - run: npm test
 
-      - name: Refresh data (live when keys exist, sample otherwise)
+      - name: Refresh data (live when keys exist; never clobber committed data with samples)
+        if: github.event_name != 'push'
         env:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           LUNARCRUSH_API_KEY: ${{ secrets.LUNARCRUSH_API_KEY }}
         run: |
           if [ -n "$COINGECKO_API_KEY" ] && [ -n "$LUNARCRUSH_API_KEY" ]; then
             npm run refresh
-          else
-            echo "API keys not configured; building site from sample fixtures"
+          elif [ ! -f site/data.json ]; then
+            echo "API keys not configured and no data committed; using sample fixtures"
             npm run refresh:sample
+          else
+            echo "API keys not configured; keeping the committed data.json"
           fi
 
       - name: Commit refreshed data

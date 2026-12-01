@@ -12,6 +12,8 @@ export interface TokenSnapshot {
   volume24hUsd: number;
   /** 24h volume ~7 days ago, from pool OHLCV. Null until history exists. */
   volume7dAgoUsd: number | null;
+  /** Actual width of the volume baseline window in days; young pools use their oldest full day. */
+  volumeBaselineDays: number | null;
   /** Liquidity ~7 days ago, from our own snapshots. Null until history exists. */
   liquidity7dAgoUsd: number | null;
   /** LunarCrush social interactions, trailing 24h. */
@@ -29,7 +31,8 @@ export type DivergenceClass =
   | "accumulation" // money flow up, attention flat: quiet buying
   | "aligned" // both up: a real rally (or both crowded)
   | "fading" // both down
-  | "neutral";
+  | "neutral"
+  | "newborn"; // launched too recently to have a flow baseline; not scored
 
 export interface ScoredToken extends TokenSnapshot {
   /** Log-change in social attention over ~7d. */

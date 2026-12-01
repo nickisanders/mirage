@@ -11,6 +11,8 @@ export interface GeckoToken {
   liquidityUsd: number;
   volume24hUsd: number;
   volume7dAgoUsd: number | null;
+  /** Actual width of the volume baseline window in days (7 when a full week exists). */
+  volumeBaselineDays?: number | null;
   /** Deepest pool for this token, used for OHLCV history lookups. */
   mainPoolAddress?: string;
 }
@@ -31,6 +33,19 @@ export interface JoinResult {
   tokens: TokenSnapshot[];
   dropped: { symbol: string; reason: string }[];
 }
+
+/**
+ * Not long-tail subjects: stablecoins, wrapped majors, liquid staking tokens,
+ * and LP tokens. Their social chatter is plumbing, not a crowd forming, and
+ * their flow numbers drown the z-scores for everything else.
+ */
+export const EXCLUDED_SYMBOLS = new Set([
+  "USDC", "USDT", "USDS", "USDG", "USD1", "PYUSD", "FDUSD", "USDE", "DAI",
+  "JUPUSD", "USDCE", "USDH", "UXD", "XAUT", "PAXG",
+  "SOL", "WSOL", "CBBTC", "WBTC", "WETH", "TBTC", "ZBTC",
+  "JITOSOL", "MSOL", "BSOL", "JUPSOL", "INF", "LST", "STSOL",
+  "JLP",
+]);
 
 /**
  * Join by symbol, then sanity-check by market cap: two unrelated tokens often
@@ -56,6 +71,10 @@ export const joinUniverse = (
   const dropped: { symbol: string; reason: string }[] = [];
 
   for (const g of gecko) {
+    if (EXCLUDED_SYMBOLS.has(g.symbol.toUpperCase())) {
+      dropped.push({ symbol: g.symbol, reason: "excluded: stablecoin, wrapped major, LST, or LP token" });
+      continue;
+    }
     const candidates = bySymbol.get(g.symbol.toUpperCase()) ?? [];
     if (candidates.length === 0) {
       dropped.push({ symbol: g.symbol, reason: "no LunarCrush coverage" });
@@ -73,6 +92,23 @@ export const joinUniverse = (
       continue;
     }
 
+    // Several mints often share a symbol (copycat launches). They would all
+    // inherit the same social stats, so keep only the deepest mint per symbol.
+    const prior = tokens.findIndex((t) => t.symbol.toUpperCase() === g.symbol.toUpperCase());
+    if (prior !== -1) {
+      const keep = tokens[prior];
+      if (
+        keep &&
+        (keep.liquidityUsd > g.liquidityUsd ||
+          (keep.liquidityUsd === g.liquidityUsd && keep.volume24hUsd >= g.volume24hUsd))
+      ) {
+        dropped.push({ symbol: g.symbol, reason: "duplicate symbol: a deeper mint was kept" });
+        continue;
+      }
+      tokens.splice(prior, 1);
+      dropped.push({ symbol: g.symbol, reason: "duplicate symbol: a deeper mint was kept" });
+    }
+
     tokens.push({
       symbol: g.symbol,
       name: g.name,
@@ -82,6 +118,7 @@ export const joinUniverse = (
       liquidityUsd: g.liquidityUsd,
       volume24hUsd: g.volume24hUsd,
       volume7dAgoUsd: g.volume7dAgoUsd,
+      volumeBaselineDays: g.volumeBaselineDays ?? null,
       liquidity7dAgoUsd: liquidityHistory.get(g.address) ?? null,
       socialVolume24h: match.socialVolume24h,
       socialVolume7dAgo: match.socialVolume7dAgo,

@@ -87,7 +87,12 @@ const loadData = async (): Promise<{ gecko: GeckoToken[]; lunar: LunarCoin[] }> 
 
   console.log("pulling 7d-ago volume from pool OHLCV...");
   await mapLimit(gecko, 5, async (t) => {
-    if (t.mainPoolAddress) t.volume7dAgoUsd = await fetchVolume7dAgo(geckoKey, t.mainPoolAddress);
+    if (!t.mainPoolAddress) return;
+    const baseline = await fetchVolume7dAgo(geckoKey, t.mainPoolAddress);
+    if (baseline) {
+      t.volume7dAgoUsd = baseline.volumeUsd;
+      t.volumeBaselineDays = baseline.daysAgo;
+    }
   });
 
   console.log("pulling LunarCrush coins list...");
@@ -128,7 +133,7 @@ writeFileSync(joinPath(ROOT, "reports", noteName), data.weeklyNote);
 if (!SAMPLE) saveLiquiditySnapshot(gecko);
 
 console.log(`\nscored ${scored.length} tokens (${dropped.length} dropped in join)`);
-for (const cls of ["mirage", "accumulation", "aligned", "fading", "neutral"] as const) {
+for (const cls of ["mirage", "accumulation", "aligned", "fading", "neutral", "newborn"] as const) {
   console.log(`  ${cls}: ${scored.filter((t) => t.class === cls).length}`);
 }
 console.log(`wrote site/data.json and reports/${noteName}`);

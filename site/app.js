@@ -30,7 +30,10 @@ const tipHtml = (t) =>
   `mirage score ${fmtZ(t.mirageScore)} (${esc(t.class)})<br>` +
   `attention z ${fmtZ(t.attentionZ)} · flow z ${fmtZ(t.flowZ)}<br>` +
   `liquidity ${fmtUsd(t.liquidityUsd)} · 24h vol ${fmtUsd(t.volume24hUsd)}` +
-  (t.altRank ? `<br>AltRank ${t.altRank}` + (t.altRank7dAgo ? ` (was ${t.altRank7dAgo})` : "") : "");
+  (t.altRank ? `<br>AltRank ${t.altRank}` + (t.altRank7dAgo ? ` (was ${t.altRank7dAgo})` : "") : "") +
+  (t.volumeBaselineDays !== null && t.volumeBaselineDays < 7
+    ? `<br>young pool: flow window ${t.volumeBaselineDays}d, not 7d`
+    : "");
 
 const attachTips = (el, t) => {
   el.addEventListener("mousemove", (ev) => showTip(ev, tipHtml(t)));
@@ -195,7 +198,9 @@ const renderTable = (tokens) => {
     .map(
       (t) => `<tr>
       <td class="sym">${esc(t.symbol)}</td><td>${esc(t.class)}</td>
-      <td>${fmtZ(t.mirageScore)}</td><td>${fmtZ(t.attentionZ)}</td><td>${fmtZ(t.flowZ)}</td>
+      <td>${t.class === "newborn" ? "n/a" : fmtZ(t.mirageScore)}</td>
+      <td>${t.class === "newborn" ? "n/a" : fmtZ(t.attentionZ)}</td>
+      <td>${t.class === "newborn" ? "n/a" : fmtZ(t.flowZ)}</td>
       <td>${fmtUsd(t.liquidityUsd)}</td><td>${fmtUsd(t.volume24hUsd)}</td>
       <td>${t.altRank ?? "n/a"}</td><td>$${t.priceUsd < 0.01 ? t.priceUsd.toPrecision(2) : t.priceUsd.toFixed(2)}</td></tr>`,
     )
@@ -216,7 +221,7 @@ const main = async () => {
     `${data.tokens.length} of the top ${data.universeSize} Solana tokens by onchain volume have social coverage · ` +
     `${data.dropped.length} dropped in the join · updated ${when.toUTCString()}`;
 
-  const counts = { mirage: 0, accumulation: 0, aligned: 0, fading: 0, neutral: 0 };
+  const counts = { mirage: 0, accumulation: 0, aligned: 0, fading: 0, neutral: 0, newborn: 0 };
   for (const t of data.tokens) counts[t.class] = (counts[t.class] ?? 0) + 1;
   $("tiles").innerHTML = [
     ["mirage", "hype, no money"],
@@ -224,12 +229,14 @@ const main = async () => {
     ["aligned", "moving together"],
     ["fading", "both leaving"],
     ["neutral", "nothing unusual"],
+    ["newborn", "too new to score"],
   ]
     .map(([k, l]) => `<div class="tile"><div class="n">${counts[k] ?? 0}</div><div class="l">${k} · ${l}</div></div>`)
     .join("");
 
-  renderScatter(data.tokens);
-  renderBars(data.tokens);
+  const scoreable = data.tokens.filter((t) => t.class !== "newborn");
+  renderScatter(scoreable);
+  renderBars(scoreable);
   renderNote(data.weeklyNote);
   renderTable(data.tokens);
 };

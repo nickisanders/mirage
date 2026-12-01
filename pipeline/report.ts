@@ -58,6 +58,23 @@ export const writeWeeklyNote = (data: Omit<RadarData, "weeklyNote">): string => 
     parts.push("");
   }
 
+  const newborns = data.tokens.filter((t) => t.class === "newborn").slice(0, 5);
+  if (newborns.length > 0) {
+    parts.push("## Fresh out of the trenches");
+    parts.push(
+      "Launched since yesterday: too young to score, moving too much money to ignore.\n\n" +
+        newborns
+          .map(
+            (t) =>
+              `- **${t.symbol}** (${t.name}): ${fmtUsd(t.volume24hUsd)} volume on day one, ` +
+              `liquidity ${fmtUsd(t.liquidityUsd)}` +
+              (t.altRank ? `, AltRank ${t.altRank}` : ""),
+          )
+          .join("\n"),
+    );
+    parts.push("");
+  }
+
   parts.push("---");
   parts.push(
     "Methodology: attention = 7d change in LunarCrush social interactions blended with AltRank movement; " +

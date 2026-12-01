@@ -48,7 +48,26 @@ export const classify = (attentionZ: number, flowZ: number): DivergenceClass => 
  * snapshot history exists (CoinGecko reports current reserves, not history,
  * so the pipeline builds that history by running daily).
  */
-export const scoreUniverse = (tokens: TokenSnapshot[]): ScoredToken[] => {
+export const scoreUniverse = (universe: TokenSnapshot[]): ScoredToken[] => {
+  // A token with no flow baseline at all (launched since yesterday) cannot
+  // diverge yet: it gets the "newborn" class instead of a fake z-score, and
+  // stays out of the cross-section so its zero deltas don't distort the mean.
+  const tokens = universe.filter(
+    (t) => t.volume7dAgoUsd !== null || t.liquidity7dAgoUsd !== null,
+  );
+  const newborns: ScoredToken[] = universe
+    .filter((t) => t.volume7dAgoUsd === null && t.liquidity7dAgoUsd === null)
+    .map((t) => ({
+      ...t,
+      attentionDelta: 0,
+      flowDelta: 0,
+      attentionZ: 0,
+      flowZ: 0,
+      mirageScore: 0,
+      class: "newborn" as const,
+    }))
+    .sort((a, b) => b.volume24hUsd - a.volume24hUsd);
+
   const attentionDeltas = tokens.map((t) => {
     const social = logDelta(t.socialVolume24h, t.socialVolume7dAgo);
     const rank = altRankDelta(t.altRank, t.altRank7dAgo);
@@ -63,7 +82,7 @@ export const scoreUniverse = (tokens: TokenSnapshot[]): ScoredToken[] => {
   const attZ = zScores(attentionDeltas);
   const flowZ = zScores(flowDeltas);
 
-  return tokens
+  const scored = tokens
     .map((t, i) => {
       const a = attZ[i] ?? 0;
       const f = flowZ[i] ?? 0;
@@ -78,4 +97,6 @@ export const scoreUniverse = (tokens: TokenSnapshot[]): ScoredToken[] => {
       };
     })
     .sort((x, y) => y.mirageScore - x.mirageScore);
+
+  return [...scored, ...newborns];
 };

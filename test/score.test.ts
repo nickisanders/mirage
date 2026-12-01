@@ -11,6 +11,7 @@ const token = (overrides: Partial<TokenSnapshot>): TokenSnapshot => ({
   liquidityUsd: 100_000,
   volume24hUsd: 100_000,
   volume7dAgoUsd: 100_000,
+  volumeBaselineDays: 7,
   liquidity7dAgoUsd: null,
   socialVolume24h: 10_000,
   socialVolume7dAgo: 10_000,
@@ -90,6 +91,23 @@ describe("scoreUniverse", () => {
     expect(scored[0]?.symbol).toBe("HYPE");
     expect(scored[scored.length - 1]?.symbol).toBe("QUIET");
     expect(scored[0]?.mirageScore).toBeGreaterThan(0);
+  });
+
+  it("classes tokens without any flow baseline as newborn and keeps them out of the cross-section", () => {
+    const universe = [
+      token({ symbol: "OLD1", volume24hUsd: 500_000, volume7dAgoUsd: 100_000 }),
+      token({ symbol: "OLD2", volume24hUsd: 80_000, volume7dAgoUsd: 120_000 }),
+      token({ symbol: "DAYONE", volume24hUsd: 9_000_000, volume7dAgoUsd: null, volumeBaselineDays: null, liquidity7dAgoUsd: null, socialVolume7dAgo: null }),
+    ];
+    const scored = scoreUniverse(universe);
+    const newborn = scored.find((t) => t.symbol === "DAYONE");
+    expect(newborn?.class).toBe("newborn");
+    expect(newborn?.mirageScore).toBe(0);
+    // the two measurable tokens are z-scored against each other only
+    expect(scored.find((t) => t.symbol === "OLD1")?.attentionZ).not.toBeNaN();
+    expect(scored.filter((t) => t.class !== "newborn")).toHaveLength(2);
+    // newborns sort after scored tokens
+    expect(scored[scored.length - 1]?.symbol).toBe("DAYONE");
   });
 
   it("returns zeros for a degenerate universe", () => {

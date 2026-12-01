@@ -123,21 +123,38 @@ export const fetchSolanaUniverse = async (
   return [...byToken.values()].map(({ bestLiquidity: _ignored, ...token }) => token);
 };
 
+export interface VolumeBaseline {
+  volumeUsd: number;
+  /** How many days back the baseline candle sits (7 for a full week). */
+  daysAgo: number;
+}
+
 /**
- * 24h volume roughly 7 days ago for one token's main pool, from daily OHLCV.
- * Returns null when the pool is younger than a week.
+ * Pick the baseline candle from a newest-first daily OHLCV list: 7 days back
+ * when the pool has a full week, otherwise the pool's oldest FULL day. The
+ * very oldest candle of a young pool is its partial launch day, so it is
+ * skipped. Pools with fewer than two full days have no usable baseline.
+ */
+export const pickVolumeBaseline = (candles: unknown[][]): VolumeBaseline | null => {
+  if (candles.length < 3) return null;
+  const idx = Math.min(7, candles.length - 2);
+  const candle = candles[idx];
+  if (!candle) return null;
+  return { volumeUsd: num(candle[5]), daysAgo: idx };
+};
+
+/**
+ * 24h volume roughly 7 days ago for one token's main pool, from daily OHLCV
+ * (see pickVolumeBaseline for the young-pool fallback).
  */
 export const fetchVolume7dAgo = async (
   apiKey: string,
   poolAddress: string,
-): Promise<number | null> => {
+): Promise<VolumeBaseline | null> => {
   const payload: any = await get(
     apiKey,
-    `/onchain/networks/${NETWORK}/pools/${poolAddress}/ohlcv/day?aggregate=1&limit=8`,
+    `/onchain/networks/${NETWORK}/pools/${poolAddress}/ohlcv/day?aggregate=1&limit=10`,
   );
-  const candles: unknown[][] = payload?.data?.attributes?.ohlcv_list ?? [];
-  if (candles.length < 8) return null;
   // ohlcv_list is newest-first: [timestamp, o, h, l, c, volume]
-  const oldest = candles[candles.length - 1];
-  return oldest ? num(oldest[5]) : null;
+  return pickVolumeBaseline(payload?.data?.attributes?.ohlcv_list ?? []);
 };
