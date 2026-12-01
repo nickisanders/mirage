@@ -1,0 +1,24 @@
+{
+  "name": "mirage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Attention vs. liquidity divergence radar for Solana long-tail tokens. CoinGecko onchain data x LunarCrush social data.",
+  "scripts": {
+    "refresh": "tsx pipeline/refresh.ts",
+    "refresh:sample": "tsx pipeline/refresh.ts --sample",
+    "site": "npx serve site",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  { "symbol": "HYPECAT", "name": "Hype Cat", "address": "HyPeCat11111111111111111111111111111111111", "priceUsd": 0.042, "marketCapUsd": 42000000, "fdvUsd": 42000000, "liquidityUsd": 310000, "volume24hUsd": 900000, "volume7dAgoUsd": 1100000 },
+  { "symbol": "QUIETFI", "name": "Quiet Finance", "address": "QuietFi1111111111111111111111111111111111", "priceUsd": 1.31, "marketCapUsd": 65000000, "fdvUsd": 90000000, "liquidityUsd": 5400000, "volume24hUsd": 7800000, "volume7dAgoUsd": 1900000 },
+  { "symbol": "SOLIDX", "name": "Solid Exchange", "address": "SolidX111111111111111111111111111111111111", "priceUsd": 3.9, "marketCapUsd": 380000000, "fdvUsd": 500000000, "liquidityUsd": 21000000, "volume24hUsd": 54000000, "volume7dAgoUsd": 17000000 },
+  { "symbol": "SLEEPY", "name": "Sleepy Protocol", "address": "SLeepy111111111111111111111111111111111111", "priceUsd": 0.08, "marketCapUsd": 8000000, "fdvUsd": 12000000, "liquidityUsd": 450000, "volume24hUsd": 50000, "volume7dAgoUsd": 240000 },
+  { "symbol": "DRIFTER", "name": "Drifter", "address": "DriFter111111111111111111111111111111111111", "priceUsd": 0.55, "marketCapUsd": 27000000, "fdvUsd": 31000000, "liquidityUsd": 1900000, "volume24hUsd": 2100000, "volume7dAgoUsd": 2000000 },
+  { "symbol": "MOONBIRD", "name": "Moonbird SOL", "address": "MoonBird11111111111111111111111111111111111", "priceUsd": 0.0009, "marketCapUsd": 900000, "fdvUsd": 900000, "liquidityUsd": 120000, "volume24hUsd": 640000, "volume7dAgoUsd": 310000 },
+  { "symbol": "RWAX", "name": "RWA Exchange", "address": "RWAX111111111111111111111111111111111111111", "priceUsd": 12.4, "marketCapUsd": 150000000, "fdvUsd": 200000000, "liquidityUsd": 8200000, "volume24hUsd": 3400000, "volume7dAgoUsd": 5200000 },
+  { "symbol": "PIPE", "name": "Pipeline DeFi", "address": "PiPe1111111111111111111111111111111111111111", "priceUsd": 0.21, "marketCapUsd": 11000000, "fdvUsd": 14000000, "liquidityUsd": 760000, "volume24hUsd": 180000, "volume7dAgoUsd": 150000 }
+]

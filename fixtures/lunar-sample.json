@@ -1,0 +1,10 @@
+[
+  { "symbol": "HYPECAT", "name": "Hype Cat", "marketCapUsd": 40000000, "socialVolume24h": 2400000, "socialVolume7dAgo": 90000, "altRank": 38, "altRank7dAgo": 910, "galaxyScore": 71 },
+  { "symbol": "QUIETFI", "name": "Quiet Finance", "marketCapUsd": 62000000, "socialVolume24h": 31000, "socialVolume7dAgo": 29500, "altRank": 1450, "altRank7dAgo": 1420, "galaxyScore": 55 },
+  { "symbol": "SOLIDX", "name": "Solid Exchange", "marketCapUsd": 390000000, "socialVolume24h": 880000, "socialVolume7dAgo": 240000, "altRank": 62, "altRank7dAgo": 300, "galaxyScore": 74 },
+  { "symbol": "SLEEPY", "name": "Sleepy Protocol", "marketCapUsd": 7800000, "socialVolume24h": 4100, "socialVolume7dAgo": 16000, "altRank": 3900, "altRank7dAgo": 2100, "galaxyScore": 31 },
+  { "symbol": "DRIFTER", "name": "Drifter", "marketCapUsd": 25000000, "socialVolume24h": 52000, "socialVolume7dAgo": 48000, "altRank": 800, "altRank7dAgo": 820, "galaxyScore": 58 },
+  { "symbol": "MOONBIRD", "name": "Moonbird", "marketCapUsd": 1000000, "socialVolume24h": 350000, "socialVolume7dAgo": 95000, "altRank": 210, "altRank7dAgo": 760, "galaxyScore": 66 },
+  { "symbol": "RWAX", "name": "RWA Exchange", "marketCapUsd": 145000000, "socialVolume24h": 99000, "socialVolume7dAgo": 160000, "altRank": 520, "altRank7dAgo": 310, "galaxyScore": 49 },
+  { "symbol": "PIPE", "name": "Pipeline DeFi", "marketCapUsd": 2000000000, "socialVolume24h": 700000, "socialVolume7dAgo": 650000, "altRank": 120, "altRank7dAgo": 130, "galaxyScore": 68 }
+]

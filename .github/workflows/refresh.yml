@@ -1,0 +1,56 @@
+name: refresh data and deploy
+
+on:
+  schedule:
+    - cron: "17 13 * * *" # daily, 13:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+      - name: Refresh data (live when keys exist, sample otherwise)
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          LUNARCRUSH_API_KEY: ${{ secrets.LUNARCRUSH_API_KEY }}
+        run: |
+          if [ -n "$COINGECKO_API_KEY" ] && [ -n "$LUNARCRUSH_API_KEY" ]; then
+            npm run refresh
+          else
+            echo "API keys not configured; building site from sample fixtures"
+            npm run refresh:sample
+          fi
+
+      - name: Commit refreshed data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "mirage-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/data.json history reports
+          git diff --cached --quiet || git commit -m "data: daily refresh"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
