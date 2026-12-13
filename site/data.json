@@ -1,753 +1,37 @@
 {
-  "generatedAt": "2026-12-12T13:24:32.489Z",
-  "universeSize": 256,
+  "generatedAt": "2026-12-13T13:24:14.908Z",
+  "universeSize": 268,
   "dropped": [
     {
       "symbol": "SOL",
       "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
     },
     {
-      "symbol": "PREDICT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
       "symbol": "UOF",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "OPENSEA",
+      "symbol": "CURSE",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "QRL",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "GPT6.3",
+      "symbol": "USOI",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "METH",
-      "reason": "market cap mismatch (ticker collision)"
+      "symbol": "CURSE",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USPR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
     },
     {
       "symbol": "NBR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "VYN",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Optimus",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "NBR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "SirCat",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "bnbxrpsola",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "PERPUP",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Chadmas",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "ZETA",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "GTA 6",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "HATCAT",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "SirCat",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "QRL",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "SirCat",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Liar Gates",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Zeroetch",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "PARTNER",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "USDG",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "MU",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "MOONCAT",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "ARIA",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "ZETA",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "Wow",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TENEO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "AU79",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "cbBTC",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "USDT",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Pingu",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "QRL",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "FOOL",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "QRL",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "AU79",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "OPENSEA",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "WARRIOR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "AU79",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "2026",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "WETH",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "ETCHY",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "Jimothy",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "WBTC",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "GOTF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Glyph",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "ZEC",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "nigger",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "USOV",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "JitoSOL",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "MemeMovie",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TOWN",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "こまち",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Glyph",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "AU79",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TA",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "TA",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "GPT-6.3",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "TRUMPMAS",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Grok Build",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FOOL",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "灭建国",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CASH",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Wow",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "PFG",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "DUBS",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "WARRIOR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TOWN",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "GTA 6",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FOOL",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "𝕏",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "AU79",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "PO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "MERKLE",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Bill Gates",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FOOL",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "PYUSD",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "MONERO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Parodycoin",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "STONK",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "JLP",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "ETCHY",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "AU79",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "AU79",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "SPCX",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "SATGLYPH",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "MCU",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Stratum",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "2026",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "MOONCAT",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "GTA 6",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TWO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "HYPE",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "NBR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "BEAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "MONERO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Optimus",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BITPE",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "TA",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "SATGLYPH",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "OPENAI",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "N/A",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "MOONCAT",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FSD V15",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Stellar",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TENEO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "QOGE",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Mog",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "DOGE64",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Glyph",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "QOGE",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "AMC",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TWO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "SPYx",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "MUSK",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CRYPTO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Shib",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "FRONTIER",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "NOAF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "USD1",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "Punch",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "NBR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "GOAT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "NBR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "2026",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "USDC",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "BAGWORKER",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "FOOL",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -755,15 +39,43 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "2026",
+      "symbol": "Optimus",
       "reason": "market cap mismatch (ticker collision)"
     },
     {
-      "symbol": "ADAM",
+      "symbol": "GORF",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "Liar Gates",
+      "symbol": "GTAVI",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USDT",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "MOTES",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -771,23 +83,375 @@
       "reason": "market cap mismatch (ticker collision)"
     },
     {
-      "symbol": "Midnight",
+      "symbol": "ITL",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "TENEO",
+      "reason": "no LunarCrush coverage"
     },
     {
       "symbol": "Optimus",
       "reason": "market cap mismatch (ticker collision)"
     },
     {
-      "symbol": "BROK",
+      "symbol": "NBR",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "HBAR",
+      "symbol": "TEDDIES",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "SirCat",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Anticipate",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Avengers",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "who",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "TWO",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CRM",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USOI",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "FAUCAT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "MOTES",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "HATCAT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "GTA6 Coin",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CURSE",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Linda",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "GAS",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "cbBTC",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "TOWN",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "PEPE",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "SirCat",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "PEIPEI",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USDG",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "MONERO",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BRUME",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "AU79",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Elon SI",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "菜猫猫",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "RAGEPROMPT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ANSEM",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "モエ",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZETA",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "菜猫猫",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Optimus",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "MONERO",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USFF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "MOTES",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "MOTES",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "FAUCAT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "christmas",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "MONERO",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ETCHY",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CASH",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "PEIPEI",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "crack",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "PARTNER",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "blah",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "WBTC",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "PYUSD",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CR7",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "TOWN",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "FAUCAT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "RAGEPROMPT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "Optimus",
       "reason": "market cap mismatch (ticker collision)"
     },
     {
@@ -799,71 +463,19 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "ADAM",
+      "symbol": "NBR",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "Ledger",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "BULLISH",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "GOTF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "MOTES",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Tori",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "LIANG",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "ASTRA",
+      "symbol": "CONCENTRIC",
       "reason": "duplicate symbol: a deeper mint was kept"
     },
     {
-      "symbol": "TA",
+      "symbol": "FAUCAT",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "PUMPY",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FOOL",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "山羊",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "ADAM",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "WWMI",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BITPE",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "MCU",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "BEAT",
+      "symbol": "GAS",
       "reason": "market cap mismatch (ticker collision)"
     },
     {
@@ -871,39 +483,339 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "FOOL",
+      "symbol": "Stellar",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "Up",
+      "symbol": "SWOLE",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "PUMPY",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "CALYPSO",
-      "reason": "duplicate symbol: a deeper mint was kept"
-    },
-    {
-      "symbol": "MM",
+      "symbol": "BEAT",
       "reason": "market cap mismatch (ticker collision)"
     },
     {
-      "symbol": "BTK",
+      "symbol": "GAIA",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "MONERO",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "HCAT",
+      "symbol": "WETH",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "ZEC",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "briefed",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Optimus",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "HYPE",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "WallStreet",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BINARY",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CALYPSO",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "WHITE HOUS",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ANSEM",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "PREDICT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "ALM",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USDC",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "RAGEPROMPT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ADAM",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "PQBNB",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "翔",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "christmas",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USFF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "MUSK",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Snowball",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEAT",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "who",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UGR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UGR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "who",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UGR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "老吴",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "UGR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CHEWNALD",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "善",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEPE",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "马上有¥",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BEATCAT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "GaiaCoin",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "QOGE",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Krillion",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "12.13",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "PQBNB",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "JUP",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "crack",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "IOTA",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "STONK",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "RAGEPROMPT",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UGR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "AMM",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BOUNCER",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "PULSE",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "AMM",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Optimus",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "BITCOIN",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "KAS",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "OUSD",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "Krillion",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ヒヨリ",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "JEWDOLPH",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "FRONTIER",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZKOIN",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "GAS",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "カイマン",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "bla",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UCA",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -911,36 +823,192 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "wOw",
+      "symbol": "GOTF",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "Pnut",
+      "symbol": "Linda",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "JOB",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NOAF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Tuzki",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "N/A",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "モエ",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UOF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Optimus",
       "reason": "market cap mismatch (ticker collision)"
     },
     {
-      "symbol": "TA",
+      "symbol": "CRM",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "Gravity",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "USBITCOIN",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TRUMP",
+      "symbol": "HBAR",
       "reason": "market cap mismatch (ticker collision)"
     },
     {
-      "symbol": "Grogneur",
+      "symbol": "MCU",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "GTFS",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BUDDY",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Krillion",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "PENGUIN",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "STELLAR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "WIKIPAD",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "TRUMPMAS",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "NBR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZK256",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "DUO",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "FFM",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "MONKE",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "KRILLION",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "META",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "João",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZKOINs",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CRACK",
       "reason": "no LunarCrush coverage"
     },
     {
       "symbol": "CALYPSO",
       "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "BTW",
+      "reason": "market cap mismatch (ticker collision)"
+    },
+    {
+      "symbol": "BLOXIOM",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "ZKOIN",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "who",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Pausers",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "MONERO",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "菜猫猫",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "BRIEFED",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Ł",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "GORF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "PULSE",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "reason": "duplicate symbol: a deeper mint was kept"
+    },
+    {
+      "symbol": "UGR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Unplug",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "UGR",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "GRO",
+      "reason": "no LunarCrush coverage"
     }
   ],
   "tokens": [
@@ -948,294 +1016,225 @@
       "symbol": "PUMP",
       "name": "Pump",
       "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-      "priceUsd": 0.002315920834096096,
-      "marketCapUsd": 809550721.788726,
-      "liquidityUsd": 19286213.0756,
-      "volume24hUsd": 3876542.46231201,
-      "volume7dAgoUsd": 7581165.181154151,
+      "priceUsd": 0.002416276325595369,
+      "marketCapUsd": 844146416.16442,
+      "liquidityUsd": 19723605.2593,
+      "volume24hUsd": 3904620.95080247,
+      "volume7dAgoUsd": 2698256.8901123935,
       "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 20867218.201600004,
-      "socialVolume24h": 4390582,
-      "socialVolume7dAgo": 13786,
-      "altRank": 1218,
-      "altRank7dAgo": 1250,
-      "galaxyScore": 61.9,
-      "attentionDelta": 5.77645787089792,
-      "flowDelta": -0.7495120655414276,
-      "attentionZ": 0.6950790903617722,
-      "flowZ": -0.5400358073044357,
-      "mirageScore": 1.2351148976662079,
+      "liquidity7dAgoUsd": 20535348.952900004,
+      "socialVolume24h": 3191538,
+      "socialVolume7dAgo": 51889,
+      "altRank": 13,
+      "altRank7dAgo": 130,
+      "galaxyScore": 62.9,
+      "attentionDelta": 5.270424977698092,
+      "flowDelta": 0.32922304475677144,
+      "attentionZ": 0.9634357371201425,
+      "flowZ": -0.14296975146279917,
+      "mirageScore": 1.1064054885829417,
       "class": "mirage"
-    },
-    {
-      "symbol": "GOOGLx",
-      "name": "Alphabet xStock",
-      "address": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
-      "priceUsd": 272.4521803125458,
-      "marketCapUsd": 63962673.3764771,
-      "liquidityUsd": 197509.5467,
-      "volume24hUsd": 1149051.6279924,
-      "volume7dAgoUsd": 152222.16622214232,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 132427,
-      "socialVolume7dAgo": 17,
-      "altRank": 299,
-      "altRank7dAgo": 909,
-      "galaxyScore": 53,
-      "attentionDelta": 9.459373382985993,
-      "flowDelta": 2.0213454371743733,
-      "attentionZ": 1.5168306692043823,
-      "flowZ": 0.5197707526726357,
-      "mirageScore": 0.9970599165317465,
-      "class": "aligned"
-    },
-    {
-      "symbol": "EURC",
-      "name": "EURC",
-      "address": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
-      "priceUsd": 1.0745378266241568,
-      "marketCapUsd": 519456557.043579,
-      "liquidityUsd": 447336.2683,
-      "volume24hUsd": 1585273.59632266,
-      "volume7dAgoUsd": 7654807.771327604,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 418738.5632,
-      "socialVolume24h": 28809,
-      "socialVolume7dAgo": 4432,
-      "altRank": 1333,
-      "altRank7dAgo": 385,
-      "galaxyScore": 88.8,
-      "attentionDelta": 1.2506740003880572,
-      "flowDelta": -1.5085127425025036,
-      "attentionZ": -0.314737732447537,
-      "flowZ": -0.8303408466945796,
-      "mirageScore": 0.5156031142470426,
-      "class": "neutral"
-    },
-    {
-      "symbol": "ONYC",
-      "name": "Onchain Yield Coin",
-      "address": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
-      "priceUsd": 1.1710365237799876,
-      "marketCapUsd": 249322154.477969,
-      "liquidityUsd": 212129.0996,
-      "volume24hUsd": 2817715.53007466,
-      "volume7dAgoUsd": 7170943.733985811,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 160186.548,
-      "socialVolume24h": 25443,
-      "socialVolume7dAgo": 2037,
-      "altRank": 575,
-      "altRank7dAgo": 445,
-      "galaxyScore": 70.8,
-      "attentionDelta": 2.396363144700469,
-      "flowDelta": -0.6532561321350574,
-      "attentionZ": -0.05910551386650731,
-      "flowZ": -0.503219525860586,
-      "mirageScore": 0.44411401199407874,
-      "class": "neutral"
-    },
-    {
-      "symbol": "RAY",
-      "name": "Raydium",
-      "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-      "priceUsd": 1.1172447971258814,
-      "marketCapUsd": 301754907.540661,
-      "liquidityUsd": 1118660.3788,
-      "volume24hUsd": 1121385.69258875,
-      "volume7dAgoUsd": 4403165.493070351,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 1252726.1979,
-      "socialVolume24h": 305336,
-      "socialVolume7dAgo": 189504,
-      "altRank": 1465,
-      "altRank7dAgo": 233,
-      "galaxyScore": 54.2,
-      "attentionDelta": -0.44228535867386487,
-      "flowDelta": -1.4809480618243853,
-      "attentionZ": -0.6924797744952935,
-      "flowZ": -0.8197978182718946,
-      "mirageScore": 0.12731804377660105,
-      "class": "fading"
-    },
-    {
-      "symbol": "MPLX",
-      "name": "Metaplex Token",
-      "address": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
-      "priceUsd": 0.04175137151612716,
-      "marketCapUsd": 19648942.8286136,
-      "liquidityUsd": 1685093.3926,
-      "volume24hUsd": 1146010.55752323,
-      "volume7dAgoUsd": 1359192.385615921,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 21034,
-      "socialVolume7dAgo": 15330,
-      "altRank": 94,
-      "altRank7dAgo": 164,
-      "galaxyScore": 55.6,
-      "attentionDelta": 0.5945966174912634,
-      "flowDelta": -0.17060372164296567,
-      "attentionZ": -0.46112518648193607,
-      "flowZ": -0.31861306727261796,
-      "mirageScore": -0.1425121192093181,
-      "class": "neutral"
-    },
-    {
-      "symbol": "SPCXx",
-      "name": "SpaceX xStock",
-      "address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
-      "priceUsd": 144.55422951738782,
-      "marketCapUsd": 85221856.0498439,
-      "liquidityUsd": 164436.8455,
-      "volume24hUsd": 1117339.5273666,
-      "volume7dAgoUsd": 167411.0611528062,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 1432111.1376999998,
-      "socialVolume24h": 1367,
-      "socialVolume7dAgo": 1664,
-      "altRank": 191,
-      "altRank7dAgo": 477,
-      "galaxyScore": 75.3,
-      "attentionDelta": 0.2611462271888068,
-      "flowDelta": -0.2661245868739499,
-      "attentionZ": -0.5355264003564766,
-      "flowZ": -0.35514819745786236,
-      "mirageScore": -0.18037820289861423,
-      "class": "neutral"
     },
     {
       "symbol": "ANT",
       "name": "Anthropic - Backpack Securities",
       "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-      "priceUsd": 120.70938187979162,
-      "marketCapUsd": 5618014.30845547,
-      "liquidityUsd": 4100217.8420999995,
-      "volume24hUsd": 26972728.41155693,
-      "volume7dAgoUsd": 4129391.40475587,
+      "priceUsd": 120.10000743026409,
+      "marketCapUsd": 5426661.7139136,
+      "liquidityUsd": 3596199.9464000002,
+      "volume24hUsd": 7177958.274122934,
+      "volume7dAgoUsd": 2708726.54710937,
       "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 4213085.178900001,
-      "socialVolume24h": 2418,
-      "socialVolume7dAgo": 48,
-      "altRank": 3705,
-      "altRank7dAgo": 2076,
-      "galaxyScore": 46.2,
-      "attentionDelta": 3.6096690657771973,
-      "flowDelta": 1.849540965285767,
-      "attentionZ": 0.21161371740323395,
-      "flowZ": 0.45405842132305185,
-      "mirageScore": -0.2424447039198179,
+      "liquidity7dAgoUsd": 3985609.7436,
+      "socialVolume24h": 1187,
+      "socialVolume7dAgo": 5,
+      "altRank": 698,
+      "altRank7dAgo": 1863,
+      "galaxyScore": 38.5,
+      "attentionDelta": 5.779129164614144,
+      "flowDelta": 0.8717235686456632,
+      "attentionZ": 1.1872320880460632,
+      "flowZ": 0.15912208603744102,
+      "mirageScore": 1.0281100020086222,
+      "class": "mirage"
+    },
+    {
+      "symbol": "EURC",
+      "name": "EURC",
+      "address": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+      "priceUsd": 1.0787645901150507,
+      "marketCapUsd": 522765058.47344,
+      "liquidityUsd": 445800.4354,
+      "volume24hUsd": 948530.438514901,
+      "volume7dAgoUsd": 2218125.480875451,
+      "volumeBaselineDays": 7,
+      "liquidity7dAgoUsd": 426113.9493,
+      "socialVolume24h": 10092,
+      "socialVolume7dAgo": 692,
+      "altRank": 550,
+      "altRank7dAgo": 1127,
+      "galaxyScore": 59.4,
+      "attentionDelta": 3.037265511955585,
+      "flowDelta": -0.8043387598232314,
+      "attentionZ": -0.019007404342197227,
+      "flowZ": -0.774194521553151,
+      "mirageScore": 0.7551871172109538,
       "class": "neutral"
     },
     {
-      "symbol": "NVDAx",
-      "name": "NVIDIA xStock",
-      "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-      "priceUsd": 128.2747839299543,
-      "marketCapUsd": 128133929.991938,
-      "liquidityUsd": 2365399.6854,
-      "volume24hUsd": 1805969.34400462,
-      "volume7dAgoUsd": 1691460.700491821,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 2506795.1164,
-      "socialVolume24h": 28993,
-      "socialVolume7dAgo": 32371,
-      "altRank": 201,
-      "altRank7dAgo": 151,
-      "galaxyScore": 43.2,
-      "attentionDelta": -0.2532174752268248,
-      "flowDelta": 0.007446907849359974,
-      "attentionZ": -0.6502939488305205,
-      "flowZ": -0.25051168531448265,
-      "mirageScore": -0.39978226351603785,
-      "class": "neutral"
+      "symbol": "CALYPSO",
+      "name": "Claudeligula",
+      "address": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+      "priceUsd": 0.0013776116355004326,
+      "marketCapUsd": 1347625.95371017,
+      "liquidityUsd": 125942.8358,
+      "volume24hUsd": 2106852.52027433,
+      "volume7dAgoUsd": 3561694.2408135263,
+      "volumeBaselineDays": 1,
+      "liquidity7dAgoUsd": null,
+      "socialVolume24h": 1004718,
+      "socialVolume7dAgo": 11032,
+      "altRank": 176,
+      "altRank7dAgo": 1,
+      "galaxyScore": 79,
+      "attentionDelta": 1.9263304001099573,
+      "flowDelta": -0.5250410108705044,
+      "attentionZ": -0.5077457134443388,
+      "flowZ": -0.6186673534207007,
+      "mirageScore": 0.11092163997636184,
+      "class": "fading"
     },
     {
-      "symbol": "PONKE",
-      "name": "Ponke",
-      "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
-      "priceUsd": 0.01344364618510214,
-      "marketCapUsd": 7462982.71434149,
-      "liquidityUsd": 861923.962,
-      "volume24hUsd": 1386807.3428182,
-      "volume7dAgoUsd": 52885.627341342115,
+      "symbol": "ACT",
+      "name": "Act I : The AI Prophecy",
+      "address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "priceUsd": 0.008973189413844368,
+      "marketCapUsd": 8508584.08334434,
+      "liquidityUsd": 1044620.596,
+      "volume24hUsd": 912486.060795126,
+      "volume7dAgoUsd": 735777.1324652028,
       "volumeBaselineDays": 7,
       "liquidity7dAgoUsd": null,
-      "socialVolume24h": 46414,
-      "socialVolume7dAgo": 3559,
-      "altRank": 12,
-      "altRank7dAgo": 580,
-      "galaxyScore": 76.5,
-      "attentionDelta": 4.5069228648641895,
-      "flowDelta": 3.2666097140415804,
-      "attentionZ": 0.41181372840056296,
-      "flowZ": 0.9960634700842869,
-      "mirageScore": -0.5842497416837239,
+      "socialVolume24h": 22381,
+      "socialVolume7dAgo": 1763,
+      "altRank": 1986,
+      "altRank7dAgo": 1963,
+      "galaxyScore": 37.7,
+      "attentionDelta": 2.534848781646908,
+      "flowDelta": 0.21524528257689646,
+      "attentionZ": -0.2400376883051822,
+      "flowZ": -0.20643835673576974,
+      "mirageScore": -0.03359933156941247,
+      "class": "neutral"
+    },
+    {
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "priceUsd": 0.018455961758579154,
+      "marketCapUsd": 114454749.714166,
+      "liquidityUsd": 1165044.2023,
+      "volume24hUsd": 1068294.18745039,
+      "volume7dAgoUsd": 2578710.918957761,
+      "volumeBaselineDays": 7,
+      "liquidity7dAgoUsd": 1318922.7814,
+      "socialVolume24h": 365435,
+      "socialVolume7dAgo": 346932,
+      "altRank": 270,
+      "altRank7dAgo": 716,
+      "galaxyScore": 50,
+      "attentionDelta": 0.5395885875092011,
+      "flowDelta": -1.0052821233561744,
+      "attentionZ": -1.1178208127233245,
+      "flowZ": -0.8860899893915896,
+      "mirageScore": -0.2317308233317349,
+      "class": "fading"
+    },
+    {
+      "symbol": "ONYC",
+      "name": "Onchain Yield Coin",
+      "address": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "priceUsd": 1.1746900854016642,
+      "marketCapUsd": 250762190.290843,
+      "liquidityUsd": 217084.859,
+      "volume24hUsd": 1065693.68911556,
+      "volume7dAgoUsd": 1032381.5324986074,
+      "volumeBaselineDays": 7,
+      "liquidity7dAgoUsd": 183140.4365,
+      "socialVolume24h": 7892,
+      "socialVolume7dAgo": 1606,
+      "altRank": 612,
+      "altRank7dAgo": 1365,
+      "galaxyScore": 58.3,
+      "attentionDelta": 1.9926959165242568,
+      "flowDelta": 0.20179181486409803,
+      "attentionZ": -0.478549255497187,
+      "flowZ": -0.21392993066638183,
+      "mirageScore": -0.2646193248308052,
       "class": "neutral"
     },
     {
       "symbol": "Punch",
       "name": "パンチ",
       "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-      "priceUsd": 0.0028979599190793732,
-      "marketCapUsd": 2878784.43609626,
-      "liquidityUsd": 432330.61559999996,
-      "volume24hUsd": 7712368.93341759,
-      "volume7dAgoUsd": 5023.484469854356,
+      "priceUsd": 0.0016390716509465202,
+      "marketCapUsd": 1627029.57511008,
+      "liquidityUsd": 281413.0631,
+      "volume24hUsd": 1432519.90293487,
+      "volume7dAgoUsd": 9626.814800708762,
       "volumeBaselineDays": 7,
       "liquidity7dAgoUsd": null,
-      "socialVolume24h": 4506565,
-      "socialVolume7dAgo": 90,
-      "altRank": 1783,
-      "altRank7dAgo": 887,
-      "galaxyScore": 69.4,
-      "attentionDelta": 10.461082678089765,
-      "flowDelta": 7.336257948066439,
-      "attentionZ": 1.7403373426784485,
-      "flowZ": 2.5526357192855933,
-      "mirageScore": -0.8122983766071448,
+      "socialVolume24h": 934416,
+      "socialVolume7dAgo": 1165,
+      "altRank": 1756,
+      "altRank7dAgo": 1148,
+      "galaxyScore": 56.5,
+      "attentionDelta": 6.473835118815537,
+      "flowDelta": 5.00253475616255,
+      "attentionZ": 1.4928569708670851,
+      "flowZ": 2.459367499734224,
+      "mirageScore": -0.966510528867139,
       "class": "aligned"
     },
     {
-      "symbol": "KMNO",
-      "name": "Kamino",
-      "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-      "priceUsd": 0.018375154853712824,
-      "marketCapUsd": 113894192.465825,
-      "liquidityUsd": 1163410.4406,
-      "volume24hUsd": 1087736.15213495,
-      "volume7dAgoUsd": 5209259.18745545,
+      "symbol": "MPLX",
+      "name": "Metaplex Token",
+      "address": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+      "priceUsd": 0.04368064218208936,
+      "marketCapUsd": 20556892.1370837,
+      "liquidityUsd": 1690023.2258,
+      "volume24hUsd": 1033709.61295199,
+      "volume7dAgoUsd": 384919.396660779,
       "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 1334242.6334,
-      "socialVolume24h": 3155,
-      "socialVolume7dAgo": 365329,
-      "altRank": 285,
-      "altRank7dAgo": 44,
-      "galaxyScore": 78.4,
-      "attentionDelta": -5.6856454249022015,
-      "flowDelta": -1.7033462943199051,
-      "attentionZ": -1.8624059915701283,
-      "flowZ": -0.9048614151891096,
-      "mirageScore": -0.9575445763810188,
-      "class": "fading"
+      "liquidity7dAgoUsd": null,
+      "socialVolume24h": 7295,
+      "socialVolume7dAgo": 17557,
+      "altRank": 65,
+      "altRank7dAgo": 529,
+      "galaxyScore": 59.6,
+      "attentionDelta": 0.1701171472493439,
+      "flowDelta": 0.9878735934877838,
+      "attentionZ": -1.28036392172106,
+      "flowZ": 0.2238003174587272,
+      "mirageScore": -1.5041642391797874,
+      "class": "neutral"
     },
     {
-      "symbol": "qrBTC",
-      "name": "Quantum-Resistant Bitcoin",
-      "address": "9j6Wj6DE16BXvpKMKyXY2EXKBj49kEgH7tJTzUgcyEpn",
-      "priceUsd": 0.00019760466349246747,
-      "marketCapUsd": 196527.459203491,
-      "liquidityUsd": 0.0116,
-      "volume24hUsd": 13552835.9125516,
+      "symbol": "GTAVI",
+      "name": "Official Grand Theft Auto VI",
+      "address": "5qPbSaTb4FQCT7dMyRUW2K3PRsN1XRxoRGz2sRCHGvq9",
+      "priceUsd": 0.0003653972002871959,
+      "marketCapUsd": 367333.7212,
+      "liquidityUsd": 191355.2568,
+      "volume24hUsd": 17130661.545464,
       "volume7dAgoUsd": null,
       "volumeBaselineDays": null,
       "liquidity7dAgoUsd": null,
-      "socialVolume24h": 31294,
-      "socialVolume7dAgo": 26427,
-      "altRank": 3326,
-      "altRank7dAgo": 980,
-      "galaxyScore": 68.4,
+      "socialVolume24h": 2382,
+      "socialVolume7dAgo": 3384,
+      "altRank": 1774,
+      "altRank7dAgo": 845,
+      "galaxyScore": 69,
       "attentionDelta": 0,
       "flowDelta": 0,
       "attentionZ": 0,
@@ -1244,21 +1243,21 @@
       "class": "newborn"
     },
     {
-      "symbol": "CALYPSO",
-      "name": "Claudeligula",
-      "address": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-      "priceUsd": 0.0012131340182521806,
-      "marketCapUsd": 1223275.02207669,
-      "liquidityUsd": 115137.844,
-      "volume24hUsd": 7319930.36431968,
+      "symbol": "PRINTER",
+      "name": "Stranger Printer",
+      "address": "8As9jgES3jMCDHvfLZ6JMGrea28MPR14PKrtVDKeWMGg",
+      "priceUsd": 0.0000920712933480616,
+      "marketCapUsd": 92489.60825,
+      "liquidityUsd": 165433.3553,
+      "volume24hUsd": 4754678.10750197,
       "volume7dAgoUsd": null,
       "volumeBaselineDays": null,
       "liquidity7dAgoUsd": null,
-      "socialVolume24h": 1138190,
-      "socialVolume7dAgo": 11027,
-      "altRank": 57,
-      "altRank7dAgo": null,
-      "galaxyScore": 83.8,
+      "socialVolume24h": 28644,
+      "socialVolume7dAgo": 820,
+      "altRank": 1744,
+      "altRank7dAgo": 1959,
+      "galaxyScore": 74.7,
       "attentionDelta": 0,
       "flowDelta": 0,
       "attentionZ": 0,
@@ -1267,21 +1266,21 @@
       "class": "newborn"
     },
     {
-      "symbol": "2026",
-      "name": "Trump 2026 Coin",
-      "address": "Bty4ihHpFub6Sz6n53Gn1PrthrDWDz9JVZmy3XbCT6Xv",
-      "priceUsd": 0.00008314149534820646,
-      "marketCapUsd": 83598.28368,
-      "liquidityUsd": 117717.0588,
-      "volume24hUsd": 5493593.26761257,
+      "symbol": "STARLINK",
+      "name": "STARLINKv2",
+      "address": "5wxaGifXYhfxvsEr2jr64h1dxwf3xWQxm9qRYDm4erfb",
+      "priceUsd": 0.008296021204063558,
+      "marketCapUsd": 8296021.17407411,
+      "liquidityUsd": 0.0115,
+      "volume24hUsd": 3839802.85474993,
       "volume7dAgoUsd": null,
       "volumeBaselineDays": null,
       "liquidity7dAgoUsd": null,
       "socialVolume24h": 0,
       "socialVolume7dAgo": null,
-      "altRank": 3505,
-      "altRank7dAgo": 1836,
-      "galaxyScore": 41.4,
+      "altRank": 5122,
+      "altRank7dAgo": 2999,
+      "galaxyScore": 47.5,
       "attentionDelta": 0,
       "flowDelta": 0,
       "attentionZ": 0,
@@ -1290,21 +1289,21 @@
       "class": "newborn"
     },
     {
-      "symbol": "Buttcoin",
-      "name": "Buttcoin",
-      "address": "Dy4HuTTmpoKNh3RTfPsXjKoPbWkHTu6gScFphyYoP7zq",
-      "priceUsd": 0.0002930232500843536,
-      "marketCapUsd": 237584.471994291,
-      "liquidityUsd": 0.0116,
-      "volume24hUsd": 5083665.86942046,
+      "symbol": "CONCENTRIC",
+      "name": "Concentric",
+      "address": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+      "priceUsd": 0.00012708906241798703,
+      "marketCapUsd": 123694.541770795,
+      "liquidityUsd": 26285.7233,
+      "volume24hUsd": 2489321.12300479,
       "volume7dAgoUsd": null,
       "volumeBaselineDays": null,
       "liquidity7dAgoUsd": null,
-      "socialVolume24h": 124158,
-      "socialVolume7dAgo": 64594,
-      "altRank": 601,
-      "altRank7dAgo": 79,
-      "galaxyScore": 67.1,
+      "socialVolume24h": 248871,
+      "socialVolume7dAgo": 7030,
+      "altRank": 106,
+      "altRank7dAgo": null,
+      "galaxyScore": 84.5,
       "attentionDelta": 0,
       "flowDelta": 0,
       "attentionZ": 0,
@@ -1313,67 +1312,21 @@
       "class": "newborn"
     },
     {
-      "symbol": "FINE",
-      "name": "This is fine",
-      "address": "2pF2AVhiXaqEQ6FKHb713k8KPhTUVeGr2CK7jeLXVNoc",
-      "priceUsd": 0.00011772954925380301,
-      "marketCapUsd": 117151.730638699,
-      "liquidityUsd": 0.0116,
-      "volume24hUsd": 2902061.86030686,
+      "symbol": "BRUME",
+      "name": "Brume",
+      "address": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+      "priceUsd": 0.000039967562840422644,
+      "marketCapUsd": 38977.6319789976,
+      "liquidityUsd": 12819.2971,
+      "volume24hUsd": 1069291.52788194,
       "volume7dAgoUsd": null,
       "volumeBaselineDays": null,
       "liquidity7dAgoUsd": null,
-      "socialVolume24h": 41272,
-      "socialVolume7dAgo": 1448,
-      "altRank": 365,
-      "altRank7dAgo": 634,
-      "galaxyScore": 75.8,
-      "attentionDelta": 0,
-      "flowDelta": 0,
-      "attentionZ": 0,
-      "flowZ": 0,
-      "mirageScore": 0,
-      "class": "newborn"
-    },
-    {
-      "symbol": "DIDDY",
-      "name": "Free Diddy",
-      "address": "AtBZ1kQqcBevSQ1LqVwCXWnV8pmDBNWCqBRe6JiBnxg4",
-      "priceUsd": 0.00006273758586707007,
-      "marketCapUsd": 62737.3732751417,
-      "liquidityUsd": 0.0058,
-      "volume24hUsd": 1997006.9783954,
-      "volume7dAgoUsd": null,
-      "volumeBaselineDays": null,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 1157,
-      "socialVolume7dAgo": 573,
-      "altRank": 3181,
-      "altRank7dAgo": 1763,
-      "galaxyScore": 65.8,
-      "attentionDelta": 0,
-      "flowDelta": 0,
-      "attentionZ": 0,
-      "flowZ": 0,
-      "mirageScore": 0,
-      "class": "newborn"
-    },
-    {
-      "symbol": "LIANG",
-      "name": "Justice for Liang Jie Cai",
-      "address": "3g4B9kG8w4qsQueZw6taTQVLf9ZfrTK1bNr9w24hwmX4",
-      "priceUsd": 0.0003916381603812887,
-      "marketCapUsd": 391326.208,
-      "liquidityUsd": 0.0407,
-      "volume24hUsd": 1582012.75935915,
-      "volume7dAgoUsd": null,
-      "volumeBaselineDays": null,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 41987,
+      "socialVolume24h": 4353,
       "socialVolume7dAgo": null,
-      "altRank": 2214,
-      "altRank7dAgo": 80,
-      "galaxyScore": 65.8,
+      "altRank": 883,
+      "altRank7dAgo": 2141,
+      "galaxyScore": 27.3,
       "attentionDelta": 0,
       "flowDelta": 0,
       "attentionZ": 0,
@@ -1382,44 +1335,44 @@
       "class": "newborn"
     },
     {
-      "symbol": "ASTRA",
-      "name": "ASTRA",
-      "address": "qeJ3qv6QzwVqxfNKkpd3SLmpDRkkqq9qjCNAmAymsRY",
-      "priceUsd": 0.0003397501575501587,
-      "marketCapUsd": 341240.336804824,
+      "symbol": "GAIA",
+      "name": "Gaia DR4 6840450861648293504",
+      "address": "7e9TevWgHyNahkhqrc9GcNaCJBqA7oCQweBE5jXrQXwT",
+      "priceUsd": 0.000123653951814472,
+      "marketCapUsd": 123023.0087,
+      "liquidityUsd": 0.0115,
+      "volume24hUsd": 1028251.78695256,
+      "volume7dAgoUsd": null,
+      "volumeBaselineDays": null,
+      "liquidity7dAgoUsd": null,
+      "socialVolume24h": 17497,
+      "socialVolume7dAgo": 87,
+      "altRank": 546,
+      "altRank7dAgo": 2117,
+      "galaxyScore": 62.8,
+      "attentionDelta": 0,
+      "flowDelta": 0,
+      "attentionZ": 0,
+      "flowZ": 0,
+      "mirageScore": 0,
+      "class": "newborn"
+    },
+    {
+      "symbol": "Pickles",
+      "name": "Buy And Do Nothing",
+      "address": "4wASAknseDpH67EyWDXSqNqxMRg9aGuP8ohtWZbehKim",
+      "priceUsd": 0.000009659888040805054,
+      "marketCapUsd": 2340694.69809052,
       "liquidityUsd": 0.0058,
-      "volume24hUsd": 1262738.07353456,
+      "volume24hUsd": 934422.514751604,
       "volume7dAgoUsd": null,
       "volumeBaselineDays": null,
       "liquidity7dAgoUsd": null,
-      "socialVolume24h": 72699,
-      "socialVolume7dAgo": 77,
-      "altRank": 837,
-      "altRank7dAgo": 814,
-      "galaxyScore": 78.1,
-      "attentionDelta": 0,
-      "flowDelta": 0,
-      "attentionZ": 0,
-      "flowZ": 0,
-      "mirageScore": 0,
-      "class": "newborn"
-    },
-    {
-      "symbol": "BITPE",
-      "name": "Bitcoin Pepe",
-      "address": "8mmKnUtPUhZ7PLhKTHaJKVGXLjDmMSXr9q8epZuwxjC8",
-      "priceUsd": 0.00006250993663487282,
-      "marketCapUsd": 62509.9222954526,
-      "liquidityUsd": 1.027,
-      "volume24hUsd": 1239324.54847934,
-      "volume7dAgoUsd": null,
-      "volumeBaselineDays": null,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 108350,
-      "socialVolume7dAgo": 103,
-      "altRank": 2818,
-      "altRank7dAgo": 14,
-      "galaxyScore": 59.4,
+      "socialVolume24h": 27484,
+      "socialVolume7dAgo": null,
+      "altRank": 3200,
+      "altRank7dAgo": 2174,
+      "galaxyScore": 78.2,
       "attentionDelta": 0,
       "flowDelta": 0,
       "attentionZ": 0,
@@ -1428,5 +1381,5 @@
       "class": "newborn"
     }
   ],
-  "weeklyNote": "# Mirage weekly: Solana attention vs. money flow (2026-12-12)\n\nUniverse: top 256 Solana tokens by onchain volume, 21 with social coverage.\n\n## Hype without money behind it\nAttention is climbing while onchain flow is flat or draining. Historically the exit-liquidity zone.\n\n- **PUMP** (Pump): mirage score 1.24, attention z 0.70 vs flow z -0.54, liquidity $19.3M, 24h volume $3.9M\n\n## Quiet accumulation\nNo quiet accumulation stood out this week.\n\n## Moving together\n- **GOOGLx** (Alphabet xStock): mirage score 1.00, attention z 1.52 vs flow z 0.52, liquidity $198k, 24h volume $1.1M\n- **Punch** (パンチ): mirage score -0.81, attention z 1.74 vs flow z 2.55, liquidity $432k, 24h volume $7.7M\n\n## Fresh out of the trenches\nLaunched since yesterday: too young to score, moving too much money to ignore.\n\n- **qrBTC** (Quantum-Resistant Bitcoin): $13.6M volume on day one, liquidity $0, AltRank 3326\n- **CALYPSO** (Claudeligula): $7.3M volume on day one, liquidity $115k, AltRank 57\n- **2026** (Trump 2026 Coin): $5.5M volume on day one, liquidity $118k, AltRank 3505\n- **Buttcoin** (Buttcoin): $5.1M volume on day one, liquidity $0, AltRank 601\n- **FINE** (This is fine): $2.9M volume on day one, liquidity $0, AltRank 365\n\n---\nMethodology: attention = 7d change in LunarCrush social interactions blended with AltRank movement; flow = 7d change in CoinGecko onchain volume and pool liquidity; both z-scored across the universe. Mirage score = attention z minus flow z.\n\nMarket data by [CoinGecko](https://www.coingecko.com). Social data by [LunarCrush](https://lunarcrush.com)."
+  "weeklyNote": "# Mirage weekly: Solana attention vs. money flow (2026-12-13)\n\nUniverse: top 268 Solana tokens by onchain volume, 16 with social coverage.\n\n## Hype without money behind it\nAttention is climbing while onchain flow is flat or draining. Historically the exit-liquidity zone.\n\n- **PUMP** (Pump): mirage score 1.11, attention z 0.96 vs flow z -0.14, liquidity $19.7M, 24h volume $3.9M\n- **ANT** (Anthropic - Backpack Securities): mirage score 1.03, attention z 1.19 vs flow z 0.16, liquidity $3.6M, 24h volume $7.2M\n\n## Quiet accumulation\nNo quiet accumulation stood out this week.\n\n## Moving together\n- **Punch** (パンチ): mirage score -0.97, attention z 1.49 vs flow z 2.46, liquidity $281k, 24h volume $1.4M\n\n## Fresh out of the trenches\nLaunched since yesterday: too young to score, moving too much money to ignore.\n\n- **GTAVI** (Official Grand Theft Auto VI): $17.1M volume on day one, liquidity $191k, AltRank 1774\n- **PRINTER** (Stranger Printer): $4.8M volume on day one, liquidity $165k, AltRank 1744\n- **STARLINK** (STARLINKv2): $3.8M volume on day one, liquidity $0, AltRank 5122\n- **CONCENTRIC** (Concentric): $2.5M volume on day one, liquidity $26k, AltRank 106\n- **BRUME** (Brume): $1.1M volume on day one, liquidity $13k, AltRank 883\n\n---\nMethodology: attention = 7d change in LunarCrush social interactions blended with AltRank movement; flow = 7d change in CoinGecko onchain volume and pool liquidity; both z-scored across the universe. Mirage score = attention z minus flow z.\n\nMarket data by [CoinGecko](https://www.coingecko.com). Social data by [LunarCrush](https://lunarcrush.com)."
 }
