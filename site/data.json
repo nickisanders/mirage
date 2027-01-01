@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-31T13:23:11.097Z",
-  "universeSize": 83,
+  "generatedAt": "2027-01-01T13:22:06.694Z",
+  "universeSize": 34,
   "dropped": [
-    {
-      "symbol": "P27",
-      "reason": "no LunarCrush coverage"
-    },
     {
       "symbol": "P27",
       "reason": "no LunarCrush coverage"
@@ -15,27 +11,31 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "SOL",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
       "symbol": "P27",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "USDG",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+      "symbol": "P27",
+      "reason": "no LunarCrush coverage"
     },
     {
       "symbol": "FCR",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "cbBTC",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+      "symbol": "FCR",
+      "reason": "no LunarCrush coverage"
     },
     {
       "symbol": "P27",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "SOL",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "UGR",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -43,7 +43,19 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "XIAOMEI",
+      "symbol": "UOAF",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "USDG",
+      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
+    },
+    {
+      "symbol": "P27",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "FCR",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -51,31 +63,7 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "XIAOMEI",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "P27",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "James",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "DP",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
+      "symbol": "Mango",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -83,71 +71,7 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "UOAF",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "2027",
-      "reason": "no LunarCrush coverage"
-    },
-    {
       "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "USDT",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "YUTO",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "HNY2027",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "PYUSD",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "P27",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "RFPT",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "SOCK",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "YANG",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -155,19 +79,11 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "FCR",
+      "symbol": "P27",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "Katniss",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "N/A",
+      "symbol": "NASA bill",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -175,23 +91,19 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "FCR",
+      "symbol": "XIAOMEI",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "FCR",
+      "symbol": "P27",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "FCR",
+      "symbol": "XIAOMEI",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "ZEC",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "HANDS",
+      "symbol": "Mango",
       "reason": "no LunarCrush coverage"
     },
     {
@@ -203,272 +115,30 @@
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "喜羊羊",
+      "symbol": "USQR",
       "reason": "no LunarCrush coverage"
     },
     {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "WBTC",
+      "symbol": "cbBTC",
       "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
     },
     {
-      "symbol": "FCR",
+      "symbol": "Katniss",
+      "reason": "no LunarCrush coverage"
+    },
+    {
+      "symbol": "Katniss",
       "reason": "no LunarCrush coverage"
     },
     {
       "symbol": "P27",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "P27",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "Caribbean",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "P27",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "ELON",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "SOCK",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "mimbo",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "HYPE",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "WETH",
-      "reason": "excluded: stablecoin, wrapped major, LST, or LP token"
-    },
-    {
-      "symbol": "US.CUBA",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "FCR",
       "reason": "no LunarCrush coverage"
     },
     {
       "symbol": "AINN",
       "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "TACR",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "NBC",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "XPAY",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "COLLECT",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "MM",
-      "reason": "market cap mismatch (ticker collision)"
-    },
-    {
-      "symbol": "P27",
-      "reason": "no LunarCrush coverage"
-    },
-    {
-      "symbol": "UOAF",
-      "reason": "no LunarCrush coverage"
     }
   ],
-  "tokens": [
-    {
-      "symbol": "ANT",
-      "name": "Anthropic - Backpack Securities",
-      "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-      "priceUsd": 151.68861995045742,
-      "marketCapUsd": 5945094.20643674,
-      "liquidityUsd": 86782.0743,
-      "volume24hUsd": 5107235.55563085,
-      "volume7dAgoUsd": 5395884.997592444,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 3754721.4084,
-      "socialVolume24h": 60,
-      "socialVolume7dAgo": 9,
-      "altRank": 1975,
-      "altRank7dAgo": 2490,
-      "galaxyScore": 39.1,
-      "attentionDelta": 1.924145927241031,
-      "flowDelta": -3.8223363739405958,
-      "attentionZ": 0.1330648068658924,
-      "flowZ": -1.6589643061853125,
-      "mirageScore": 1.792029113051205,
-      "class": "neutral"
-    },
-    {
-      "symbol": "Max",
-      "name": "Pope Leo XIV Dog",
-      "address": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-      "priceUsd": 0.003810956548652693,
-      "marketCapUsd": 3786465.55809554,
-      "liquidityUsd": 181732.4289,
-      "volume24hUsd": 5177174.06361384,
-      "volume7dAgoUsd": 2420451.327449368,
-      "volumeBaselineDays": 3,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 664354,
-      "socialVolume7dAgo": 23697,
-      "altRank": 70,
-      "altRank7dAgo": 1585,
-      "galaxyScore": 74.3,
-      "attentionDelta": 4.893348210898841,
-      "flowDelta": 0.7603051181249754,
-      "attentionZ": 1.1559989848513679,
-      "flowZ": -0.14034803869711782,
-      "mirageScore": 1.2963470235484857,
-      "class": "mirage"
-    },
-    {
-      "symbol": "POPCAT",
-      "name": "POPCAT",
-      "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-      "priceUsd": 0.025737943965024546,
-      "marketCapUsd": 25223143.9829711,
-      "liquidityUsd": 2098738.8257,
-      "volume24hUsd": 4437485.3638848,
-      "volume7dAgoUsd": 91444.67365455853,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 316221,
-      "socialVolume7dAgo": 22035,
-      "altRank": 34,
-      "altRank7dAgo": 297,
-      "galaxyScore": 85,
-      "attentionDelta": 3.7474528260554414,
-      "flowDelta": 3.8820982954491594,
-      "attentionZ": 0.7612210473549337,
-      "flowZ": 0.8941657697747952,
-      "mirageScore": -0.13294472241986155,
-      "class": "aligned"
-    },
-    {
-      "symbol": "PUMP",
-      "name": "Pump",
-      "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-      "priceUsd": 0.003804131580786357,
-      "marketCapUsd": 1318570757.606,
-      "liquidityUsd": 26471797.751399998,
-      "volume24hUsd": 17193855.13168642,
-      "volume7dAgoUsd": 4318520.406356625,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 20885110.4711,
-      "socialVolume24h": 5907083,
-      "socialVolume7dAgo": 1943831,
-      "altRank": 12,
-      "altRank7dAgo": 3,
-      "galaxyScore": 61.2,
-      "attentionDelta": 0.4183438455297407,
-      "flowDelta": 1.6186824746993373,
-      "attentionZ": -0.3857063200263416,
-      "flowZ": 0.14410489518267888,
-      "mirageScore": -0.5298112152090204,
-      "class": "neutral"
-    },
-    {
-      "symbol": "KMNO",
-      "name": "Kamino",
-      "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-      "priceUsd": 0.019962978719434782,
-      "marketCapUsd": 126959843.634986,
-      "liquidityUsd": 1249945.3238,
-      "volume24hUsd": 4906122.45399696,
-      "volume7dAgoUsd": 49883.32551843465,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 68600,
-      "socialVolume7dAgo": 87203,
-      "altRank": 18,
-      "altRank7dAgo": 809,
-      "galaxyScore": 71.7,
-      "attentionDelta": 1.6627704900437315,
-      "flowDelta": 4.588532552837091,
-      "attentionZ": 0.043017096251297085,
-      "flowZ": 1.128267118753919,
-      "mirageScore": -1.085250022502622,
-      "class": "accumulation"
-    },
-    {
-      "symbol": "CASH",
-      "name": "CASH",
-      "address": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
-      "priceUsd": 1.00072406980025,
-      "marketCapUsd": 141346817.101053,
-      "liquidityUsd": 0,
-      "volume24hUsd": 6851167.19050378,
-      "volume7dAgoUsd": 6351867.479161823,
-      "volumeBaselineDays": 7,
-      "liquidity7dAgoUsd": 0,
-      "socialVolume24h": 1,
-      "socialVolume7dAgo": 58,
-      "altRank": 2237,
-      "altRank7dAgo": 2089,
-      "galaxyScore": 54.3,
-      "attentionDelta": -3.4186153633125564,
-      "flowDelta": 0.07567015818488088,
-      "attentionZ": -1.7075956152971494,
-      "flowZ": -0.36722543882896286,
-      "mirageScore": -1.3403701764681866,
-      "class": "neutral"
-    },
-    {
-      "symbol": "faucet",
-      "name": "self-replicating faucet",
-      "address": "QBhBqQkyGonf8KsH9SngCHjmDwc7sBHPNyPW4EXamPT",
-      "priceUsd": 0.00008507793431672125,
-      "marketCapUsd": 85077.93432,
-      "liquidityUsd": 122965.7857,
-      "volume24hUsd": 5731334.96668367,
-      "volume7dAgoUsd": null,
-      "volumeBaselineDays": null,
-      "liquidity7dAgoUsd": null,
-      "socialVolume24h": 161049,
-      "socialVolume7dAgo": 10,
-      "altRank": 105,
-      "altRank7dAgo": null,
-      "galaxyScore": 81.3,
-      "attentionDelta": 0,
-      "flowDelta": 0,
-      "attentionZ": 0,
-      "flowZ": 0,
-      "mirageScore": 0,
-      "class": "newborn"
-    }
-  ],
-  "weeklyNote": "# Mirage weekly: Solana attention vs. money flow (2026-12-31)\n\nUniverse: top 83 Solana tokens by onchain volume, 7 with social coverage.\n\n## Hype without money behind it\nAttention is climbing while onchain flow is flat or draining. Historically the exit-liquidity zone.\n\n- **Max** (Pope Leo XIV Dog): mirage score 1.30, attention z 1.16 vs flow z -0.14, liquidity $182k, 24h volume $5.2M\n\n## Quiet accumulation\nMoney is flowing in faster than anyone is talking about it.\n\n- **KMNO** (Kamino): mirage score -1.09, attention z 0.04 vs flow z 1.13, liquidity $1.2M, 24h volume $4.9M\n\n## Moving together\n- **POPCAT** (POPCAT): mirage score -0.13, attention z 0.76 vs flow z 0.89, liquidity $2.1M, 24h volume $4.4M\n\n## Fresh out of the trenches\nLaunched since yesterday: too young to score, moving too much money to ignore.\n\n- **faucet** (self-replicating faucet): $5.7M volume on day one, liquidity $123k, AltRank 105\n\n---\nMethodology: attention = 7d change in LunarCrush social interactions blended with AltRank movement; flow = 7d change in CoinGecko onchain volume and pool liquidity; both z-scored across the universe. Mirage score = attention z minus flow z.\n\nMarket data by [CoinGecko](https://www.coingecko.com). Social data by [LunarCrush](https://lunarcrush.com)."
+  "tokens": [],
+  "weeklyNote": "# Mirage weekly: Solana attention vs. money flow (2027-01-01)\n\nUniverse: top 34 Solana tokens by onchain volume, 0 with social coverage.\n\n## Hype without money behind it\nNo strong mirages this week: attention and money are moving together.\n\n## Quiet accumulation\nNo quiet accumulation stood out this week.\n\n---\nMethodology: attention = 7d change in LunarCrush social interactions blended with AltRank movement; flow = 7d change in CoinGecko onchain volume and pool liquidity; both z-scored across the universe. Mirage score = attention z minus flow z.\n\nMarket data by [CoinGecko](https://www.coingecko.com). Social data by [LunarCrush](https://lunarcrush.com)."
 }
